@@ -1,5 +1,8 @@
-## Hi there 👋
-
+## Willkommen zu unserem Profil! :wave:
+<p align="center">
+  Wir sind der MINT-Club in Hadamar!
+</p>
+<!-- Mehr Ideen sollten wir hier reinmachen! -->
 <!--
 **MINT-Club-Hadamar/MINT-Club-Hadamar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
