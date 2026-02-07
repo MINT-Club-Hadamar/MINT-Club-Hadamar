@@ -1,4 +1,4 @@
-## Willkommen zu unserem Profil! :wave:
+<h2 align="center"> Willkommen zu unserem Profil! :wave:</h2>
 <p align="center">
   Wir sind der MINT-Club in Hadamar!
 </p>
